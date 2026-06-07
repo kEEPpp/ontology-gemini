@@ -1,0 +1,11 @@
+{"id":"B_01","label":"Building","properties":{"name":"NY-Center","description":"뉴욕 센터 빌딩","floors":15,"area_sqft":50000}}
+{"id":"I_01","label":"Issue","properties":{"title":"콘크리트 균열 (Concrete Crack Issue)","date":"2018-04-12","location":"지하 2층 주차장 기둥 구역","cost":15000,"description":"습기 침투로 인한 피복 박리 및 철근 부식 균열 현상 발생.","action_taken":"철근 방청 처리 및 고강도 콘크리트 몰탈 패치 리페어 작업 수행."}}
+{"id":"C_C1","label":"Contractor","properties":{"code":"C1","company_name":"태평양 구조 엔지니어링 (Pacific Structural Eng)"}}
+{"id":"P_SPM_John","label":"Person","properties":{"name":"SPM-John","role":"Project Architect"}}
+{"id":"I_02","label":"Issue","properties":{"title":"배관 누수 및 밸브 교체 (Water Leakage Issue)","date":"2021-08-30","location":"8층 탕비실 및 메인 급수관 통로","cost":8500,"description":"배관 결속부 부식으로 인한 지속적인 미세 누수 발생. 하부층 천장 마감재 손상.","action_taken":"메인 차단 밸브 교체 및 부식관 교체, 배관 용접 보강 작업 완료."}}
+{"id":"C_C2","label":"Contractor","properties":{"code":"C2","company_name":"서부 배관 플러밍 (Western Plumbing Inc)"}}
+{"id":"P_PM_Sarah","label":"Person","properties":{"name":"PM-Sarah","role":"Project Architect"}}
+{"id":"I_03","label":"Issue","properties":{"title":"옥상 방수 누수 (Roof Waterproofing Issue)","date":"2024-06-15","location":"옥상 정원 및 기계실 상부 슬래브","cost":35000,"description":"우천 시 균열 틈새로 빗물이 스며들어 15층 사무실 천장 전반으로 누수 확대됨.","action_taken":"우레탄 탄성 코팅 전면 방수 시공 및 조인트 실란트 재충진 작업 수행."}}
+{"id":"I_04","label":"Issue","properties":{"title":"공조기 에어 필터 및 송풍기 고장 (HVAC Fan Failure)","date":"2025-11-20","location":"옥상 실외기실 HVAC 설비","cost":12000,"description":"송풍기 베어링 마모로 인한 심한 소음 및 모터 과열로 인한 작동 중단.","action_taken":"고속 모터 베어링 및 팬 벨트 전면 교체, 제어 회로 진단."}}
+{"id":"C_C3","label":"Contractor","properties":{"code":"C3","company_name":"메트로 기계 HVAC (Metro HVAC Solutions)"}}
+{"id":"P_PA_Dave","label":"Person","properties":{"name":"PA-Dave","role":"Project Architect"}}

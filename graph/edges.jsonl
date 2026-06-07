@@ -1,0 +1,12 @@
+{"source":"B_01","target":"I_01","type":"HAS_ISSUE","properties":{}}
+{"source":"I_01","target":"C_C1","type":"REPAIRED_BY","properties":{"cost":15000,"completion_date":"2018-04-12"}}
+{"source":"P_SPM_John","target":"I_01","type":"CONTRACTED_BY","properties":{"role":"Project Architect"}}
+{"source":"B_01","target":"I_02","type":"HAS_ISSUE","properties":{}}
+{"source":"I_02","target":"C_C2","type":"REPAIRED_BY","properties":{"cost":8500,"completion_date":"2021-08-30"}}
+{"source":"P_PM_Sarah","target":"I_02","type":"CONTRACTED_BY","properties":{"role":"Project Architect"}}
+{"source":"B_01","target":"I_03","type":"HAS_ISSUE","properties":{}}
+{"source":"I_03","target":"C_C1","type":"REPAIRED_BY","properties":{"cost":35000,"completion_date":"2024-06-15"}}
+{"source":"P_SPM_John","target":"I_03","type":"CONTRACTED_BY","properties":{"role":"Project Architect"}}
+{"source":"B_01","target":"I_04","type":"HAS_ISSUE","properties":{}}
+{"source":"I_04","target":"C_C3","type":"REPAIRED_BY","properties":{"cost":12000,"completion_date":"2025-11-20"}}
+{"source":"P_PA_Dave","target":"I_04","type":"CONTRACTED_BY","properties":{"role":"Project Architect"}}
